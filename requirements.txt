@@ -11,4 +11,7 @@ requests
 beautifulsoup4
 rapidfuzz
 gradio
+lightgbm
+librosa
+transformers<5
 pytest
