@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+/data/audio/
+/data/transcripts/
+/features/
+/models/
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+*.npy
+*.pt
+*.joblib

@@ -1,0 +1,14 @@
+numpy
+pandas
+torch
+torchaudio
+transformers
+sentence-transformers
+nnAudio
+scikit-learn
+joblib
+requests
+beautifulsoup4
+rapidfuzz
+gradio
+pytest
